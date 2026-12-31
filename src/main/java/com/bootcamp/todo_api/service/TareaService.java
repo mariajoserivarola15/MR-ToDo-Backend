@@ -1,6 +1,6 @@
 package com.bootcamp.todo_api.service;
 
-import com.bootcamp.todo_api.dto.ResumenTareas;
+import com.bootcamp.todo_api.model.ResumenTareas;
 import com.bootcamp.todo_api.exception.TareaDuplicadaException;
 import com.bootcamp.todo_api.exception.TareaNoEncontrada;
 import com.bootcamp.todo_api.model.Tarea;

@@ -1,6 +1,6 @@
 package com.bootcamp.todo_api.controller;
 
-import com.bootcamp.todo_api.dto.ResumenTareas;
+import com.bootcamp.todo_api.model.ResumenTareas;
 import com.bootcamp.todo_api.model.Tarea;
 import com.bootcamp.todo_api.model.TareaNueva;
 import com.bootcamp.todo_api.service.TareaService;
